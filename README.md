@@ -13,3 +13,7 @@ Both tracks are by BudgetPixel AI, [CC BY 4.0](https://creativecommons.org/licen
 
 - [Aggressive Drift Phonk Ride](https://budgetpixel.com/background-music/aggressive-drift-phonk-ride-727a1e10)
 - [Funky Brazilian Phonk](https://budgetpixel.com/background-music/funky-brazilian-phonk-54fb718d)
+
+## Libraries
+
+[anime.js](https://animejs.com) 4.5.0, MIT, included as `anime.umd.min.js`.
